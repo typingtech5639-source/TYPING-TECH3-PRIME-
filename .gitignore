@@ -1,10 +1,4 @@
 node_modules/
-data/
 session/
-sessions/
-temp/
-tmp/
 .env
 *.log
-.update-*
-*.wk-tmp
