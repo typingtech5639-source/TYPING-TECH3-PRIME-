@@ -1,14 +1,14 @@
 {
     "name": "Typing-tech-md-bot",
     "version": "1.2.54",
-    "description": "TYPING-TECH MD WhatsApp Bot — Self-Hosted Edition",
+    "description": "TYPING-TECH_MD WhatsApp Bot — Self-Hosted Edition",
     "main": "index.js",
     "scripts": {
         "start": "node start.js",
         "install-bot": "npm install Typing-tech-md-engine@latest --legacy-peer-deps"
     },
     "dependencies": {
-        "typing-tech md-engine": "^1.4.7",
+        "typing-tech_md-engine": "^1.4.7",
         "@whiskeysockets/baileys": "7.0.0-rc14"
     },
     "engines": {
